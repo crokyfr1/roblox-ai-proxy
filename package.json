@@ -1,0 +1,12 @@
+{
+  "name": "roblox-ai-spawner-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server to connect Roblox to Anthropic API",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
